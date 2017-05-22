@@ -4,7 +4,7 @@ Quickstart Manual
 Purpose
 -------
 
-This page provides simple walk-throughs of the SPM Batch Editor GUI, the scripts to run the main examples, and the most common output plots of the PhysIO Toolbox
+This page provides simple walk-throughs of the SPM Batch Editor GUI, the scripts to run the main examples, and the most common output plots of the PhysIO Toolbox.
 
 One-Page-Quickstart (with SPM)
 ------------------------------
@@ -18,4 +18,4 @@ One-Page-Quickstart (with SPM)
 4. Change directory (!) to `examples/Philips/ECG3T`-folder and load an example spm_job file into the batch editor, e.g : `example_spm_job_ECG3T.m`
 5. Press Play!
 
-[images/one_page_quickstart.png]
+![alt text](images/one_page_quickstart.png)
