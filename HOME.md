@@ -5,9 +5,9 @@ Several documentation files are provided with this toolbox, and are linked in th
 You can find them in `physio/docs`.
 
 List of Documentation files:
+- [x] [HOME](HOME): This page. Landing Page of Wiki. Navigation to all other files and this explanation
 - [x] [FAQ](FAQ): Frequently asked questions (for users)
 - [x] [QUICKSTART](QUICKSTART): Example script and how to use on test data, Intro to Batch Editor GUI
-- [ ] MANUAL.md: Reference Manual (mostly for developers) listing all functions, and rationales of the toolbox, disecting its modular structure
-- [x] [Home](Home): This page. Landing Page of Wiki. Navigation to all other files and this explanation
 - [x] [EXAMPLES](EXAMPLES): List and explanation of all examples
-- [ ] CHANGELOG.md: List of all toolbox versions and the respective release notes, i.e. major changes in functionality, bugfixes etc.
+- [ ] [MANUAL](MANUAl): Reference Manual (mostly for developers) listing all functions, and rationales of the toolbox, disecting its modular structure
+- [ ] [CHANGELOG](git@tnurepository.ethz.ch:physio/physio-public.git/CHANGELOG.md): List of all toolbox versions and the respective release notes, i.e. major changes in functionality, bugfixes etc.
