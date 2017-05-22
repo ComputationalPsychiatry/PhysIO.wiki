@@ -6,7 +6,7 @@ You can find them in `physio/docs`.
 
 List of Documentation files:
 - [x] [FAQ](FAQ): Frequently asked questions (for users)
-- [x] [QUICKSTART](QUICKSTART]): Example script and how to use on test data, Intro to Batch Editor GUI
+- [x] [QUICKSTART](QUICKSTART): Example script and how to use on test data, Intro to Batch Editor GUI
 - [ ] MANUAL.md: Reference Manual (mostly for developers) listing all functions, and rationales of the toolbox, disecting its modular structure
 - [x] [Home](Home): This page. Landing Page of Wiki. Navigation to all other files and this explanation
 - [x] [EXAMPLES](EXAMPLES): List and explanation of all examples
