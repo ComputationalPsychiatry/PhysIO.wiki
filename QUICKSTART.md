@@ -16,3 +16,6 @@ One-Page-Quickstart (with SPM)
 2. (Re-)Start SPM (spm fmri) and the Batch editor.
 3. The PhysIO Toolbox should now occur under SPM -> Tools -> TAPAS PhysIO Toolbox
 4. Change directory (!) to `examples/Philips/ECG3T`-folder and load an example spm_job file into the batch editor, e.g : `example_spm_job_ECG3T.m`
+5. Press Play!
+
+[images/one_page_quickstart.png]
