@@ -10,5 +10,5 @@ List of Documentation files:
 * [x] [QUICKSTART](QUICKSTART): Example script and how to use on test data, Intro to Batch Editor GUI
 * [x] [EXAMPLES](EXAMPLES): List and explanation of all examples
 * [ ] [MANUAL](MANUAl): Reference Manual (mostly for developers) listing all functions, and rationales of the toolbox, disecting its modular structure
-* [ ] [README](/../../README.md): from main physio-public repository, similar info to this page
-* [ ] [CHANGELOG](https://tnurepository.ethz.ch/physio/physio-public/CHANGELOG.md): List of all toolbox versions and the respective release notes, i.e. major changes in functionality, bugfixes etc.
+* [ ] [README](https://tnurepository.ethz.ch/physio/physio-public/blob/master/README.md): from main physio-public repository, similar info to this page
+* [ ] [CHANGELOG](https://tnurepository.ethz.ch/physio/physio-public/blob/master/CHANGELOG.md): List of all toolbox versions and the respective release notes, i.e. major changes in functionality, bugfixes etc.
