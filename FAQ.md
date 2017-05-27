@@ -112,7 +112,7 @@ Currently, PhysIO natively supports the following physiological logfile types:
 
 * General Electric
 * Philips SCANPHYSLOG files (all versions from release 2.6 to 5.3)
-* Siemens VB (files `.ecg', `.resp`, `.puls`
+* Siemens VB (files `.ecg`, `.resp`, `.puls`
 * Siemens VD (files (`*_ECG.log`, `*_RESP.log`, `*_PULS.log`)
 * Biopac .mat-export
     - assuming the following variables (as columns): `data`, `isi`, `isi_units`, `labels`, `start_sample`, `units`
