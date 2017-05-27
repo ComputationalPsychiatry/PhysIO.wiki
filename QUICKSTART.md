@@ -18,4 +18,4 @@ One-Page-Quickstart (with SPM)
 4. Change directory (!) to `examples/Philips/ECG3T`-folder and load an example spm_job file into the batch editor, e.g : `example_spm_job_ECG3T.m`
 5. Press Play!
 
-![Quickstart PhysIO Toolbox using SPM Batch Editor GUI](/images/one_page_quickstart.png)
+![Quickstart PhysIO Toolbox using SPM Batch Editor GUI](images/one_page_quickstart.png)
