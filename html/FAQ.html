@@ -1,0 +1,78 @@
+<h1 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h1>
+<h2 id="what-is-the-physio-toolbox">1. What is the PhysIO Toolbox?</h2>
+<p>PhysIO is a toolbox for model-based physiological noise correction of fMRI data.</p>
+<p>PhysIO stands for Physiological Input/Output toolbox, which summarizes its core purpose. A quote from our <a href="http://dx.doi.org/10.1016/j.jneumeth.2016.10.019%3E">paper</a>:</p>
+<blockquote>
+<p>In short, the toolbox transforms physiological input, i.e. peripheral recordings, into physiological output, i.e. regressors encoding components of physiological noise [...] A modular Matlab implementation supports command-line operation and is compatible with all major fMRI analysis packages via the export of regressor text-files. For the Statistical Parametric Mapping <a href="http://www.fil.ion.ucl.ac.uk/spm">SPM</a> software package in particular, PhysIO features a full integration as a Batch Editor Tool, which allows user-friendly, GUI-based setup and inclusion into existing preprocessing and modeling pipelines.</p>
+</blockquote>
+<h2 id="how-do-i-cite-physio">2. How do I cite PhysIO?</h2>
+<p>The core reference for PhysIO is: <em>The PhysIO Toolbox for Modeling Physiological Noise in fMRI Data</em> (<a href="http://dx.doi.org/10.1016/j.jneumeth.2016.10.019" class="uri">http://dx.doi.org/10.1016/j.jneumeth.2016.10.019</a>)</p>
+<p>Please cite this paper if you use PhysIO in your work. Moreover, this paper is also a good source for more information on PhysIO (see next question).</p>
+<p>A standard snippet to include in your method section could look like the following, assuming you use our specific implementation of RETROICOR, which uses Fourier expansions of different order for the estimated phases of cardiac pulsation (3rd order), respiration (4th order) and cardio-­‐respiratory interactions (1st order) following (Harvey et al., 2008)</p>
+<blockquote>
+<p>Correction for physiological noise was performed via RETROICOR [1,2] using Fourier<br />
+expansions of different order for the estimated phases of cardiac pulsation (3rd order),<br />
+respiration (4th order) and cardio-­‐respiratory interactions (1st order) [2]: The<br />
+corresponding confound regressors were created using the Matlab PhysIO Toolbox ([4],<br />
+open source code available as part of the TAPAS software collection:<br />
+<a href="https://www.tnu.ethz.ch/en/software/tapas.html" class="uri">https://www.tnu.ethz.ch/en/software/tapas.html</a>).</p>
+</blockquote>
+<ol>
+<li><p>Glover, G.H., Li, T.Q. &amp; Ress, D. Image-­‐based method for retrospective correction<br />
+of PhysIOlogical motion effects in fMRI: RETROICOR. Magn Reson Med 44, 162-­‐<br />
+7 (2000).</p></li>
+<li><p>Hutton, C. et al. The impact of PhysIOlogical noise correction on fMRI at 7 T.<br />
+NeuroImage 57, 101-­‐112 (2011).</p></li>
+<li><p>Harvey, A.K. et al. Brainstem functional magnetic resonance imaging:<br />
+Disentangling signal from PhysIOlogical noise. Journal of Magnetic Resonance<br />
+Imaging 28, 1337-­‐1344 (2008).</p></li>
+<li><p>Kasper, L., Bollmann, S., Diaconescu, A.O., Hutton, C., Heinzle, J., Iglesias, S.,<br />
+Hauser, T.U., Sebold, M., Manjaly, Z.-M., Pruessmann, K.P., Stephan, K.E., 2016.<br />
+The PhysIO Toolbox for Modeling PhysIOlogical Noise in fMRI Data. Journal of<br />
+Neuroscience Methods accepted. <a href="doi:10.1016/j.jneumeth.2016.10.019" class="uri">doi:10.1016/j.jneumeth.2016.10.019</a></p></li>
+</ol>
+<p>If you use respiratory‐volume-­per time (RVT), heart-‐rate<br />
+variability (HRV), noise ROIs or 12/24 regressor motion modeling, also include the<br />
+respective references:</p>
+<ol>
+<li><p>Behzadi, Y., Restom, K., Liau, J., Liu, T.T., 2007. A component based noise<br />
+correction method (CompCor) for BOLD and perfusion based fMRI. NeuroImage 37,<br />
+90–101. <a href="doi:10.1016/j.neuroimage.2007.04.042" class="uri">doi:10.1016/j.neuroimage.2007.04.042</a></p></li>
+<li><p>Birn, R.M., Smith, M.A., Jones, T.B., Bandettini, P.A., 2008. The respiration response<br />
+function: The temporal dynamics of fMRI s ignal fluctuations related to changes in<br />
+respiration. NeuroImage 40, 644–654. <a href="doi:10.1016/j.neuroimage.2007.11.059" class="uri">doi:10.1016/j.neuroimage.2007.11.059</a><br />
+PhysIO Toolbox | Citing this work 20</p></li>
+<li><p>Chang, C., Cunningham, J.P., Glover, G.H., 2009. Influence of heart rate on the<br />
+BOLD signal: The cardiac response function. NeuroImage 44, 857–869.<br />
+<a href="doi:10.1016/j.neuroimage.2008.09.029" class="uri">doi:10.1016/j.neuroimage.2008.09.029</a></p></li>
+<li><p>Siegel, J.S., Power, J.D., Dubis, J.W., Vogel, A.C., Church, J.A., Schlaggar, B.L.,<br />
+Petersen, S.E., 2014. Statistical improvements in functional magnetic resonance<br />
+imaging analyses produced by censoring high-motion data points. Hum. Brain Mapp.<br />
+35, 1981–1996. <a href="doi:10.1002/hbm.22307" class="uri">doi:10.1002/hbm.22307</a></p></li>
+<li><h2 id="where-do-i-find-more-documentation-for-physio">Where do I find more documentation for PhysIO?</h2></li>
+</ol>
+<ul>
+<li>The paper describing its structure, objective and modules:</li>
+<li>README.md in the main folder when downloading
+<ul>
+<li>For help on installation and getting started</li>
+</ul></li>
+<li>Quickstart
+<ul>
+<li>PDF (or markdown .md file)</li>
+<li>Tutorial matlab-scripts</li>
+</ul></li>
+<li>Reference Manual (for developers)</li>
+</ul>
+<h2 id="i-am-using-fsl-afni-brainvoyager-etc.-for-my-fmri-analyses.-do-i-need-spm-for-physio-to-work">4. I am using FSL, AFNI, BrainVoyager, etc., for my fMRI Analyses. Do I need SPM for PhysIO to work?</h2>
+<p>No, the basic functionality of PhysIO, i.e. creating nuisance regressors for your GLM analysis, is available in plain Matlab. The following extra functionality related to automatising and assessing noise correction, require the installation of SPM:</p>
+<ul>
+<li>GUI (SPM Batch Editor)</li>
+<li>Pipeline dependencies (automatic input of realignment parameters, feed-in of multiple regressors file to GLM)</li>
+<li>Model assessment via F-tests and automatic F-map/tSNR report</li>
+<li>Noise-ROIs model (read-in of nifti files via SPM)</li>
+</ul>
+<h2 id="i-cannot-find-the-answer-to-my-question-in-the-faq.-whom-do-i-ask-for-help">5. I cannot find the answer to my question in the FAQ. Whom do I ask for help?</h2>
+<p>Subscribe to our TAPAS mailing list by clicking <strong>Subscribe</strong> on the left side of <a href="https://sympa.ethz.ch/sympa/info/tapas">this website</a></p>
+<p>Afterwards you can send e-mails with your questions to <code>tapas@sympa.ethz.ch</code>. Both, core developers of PhysIO and experienced users are receiving your e-mail and are eager to help.</p>
+<p>The mailing list also has a searchable archive (click <strong>Archive</strong> on the left of above-mentioned website), where you might already find the answer to your question.</p>
