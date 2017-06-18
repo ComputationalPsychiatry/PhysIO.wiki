@@ -137,7 +137,12 @@ Have a look at our publication: _The PhysIO Toolbox for Modeling Physiological N
 The figures there give a good overview of the toolbox output figures.
 
 
-9. I cannot find the answer to my question in the FAQ. Whom do I ask for help?
+9. I want to access subject's physiological measures, e.g. heart rate or respiratory volume (per time), before they enter the regressors. Where can I do that?
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+physio.ons_secs
+
+10. I cannot find the answer to my question in the FAQ. Whom do I ask for help?
 ------------------------------------------------------------------------------
 Subscribe to our TAPAS mailing list by clicking **Subscribe** on the left side of [this website]( <https://sympa.ethz.ch/sympa/info/tapas>)
 
