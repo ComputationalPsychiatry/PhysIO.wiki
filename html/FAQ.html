@@ -5,7 +5,22 @@
 <blockquote>
 <p>In short, the toolbox transforms physiological input, i.e. peripheral recordings, into physiological output, i.e. regressors encoding components of physiological noise [...] A modular Matlab implementation supports command-line operation and is compatible with all major fMRI analysis packages via the export of regressor text-files. For the Statistical Parametric Mapping <a href="http://www.fil.ion.ucl.ac.uk/spm">SPM</a> software package in particular, PhysIO features a full integration as a Batch Editor Tool, which allows user-friendly, GUI-based setup and inclusion into existing preprocessing and modeling pipelines.</p>
 </blockquote>
-<h2 id="how-do-i-cite-physio">2. How do I cite PhysIO?</h2>
+<h2 id="how-does-physio-differ-from-other-toolboxes-for-physiological-noise-correction-for-fmri-using-peripheral-recordings">2. How does PhysIO differ from other toolboxes for physiological noise correction for fMRI using peripheral recordings?</h2>
+<p>Citing from the introduction of our <a href="http://dx.doi.org/10.1016/j.jneumeth.2016.10.019%3E">paper</a>: again</p>
+<blockquote>
+<h3 id="highlights">Highlights</h3>
+</blockquote>
+<ul>
+<li>A Toolbox to integrate preprocessing of physiological data and fMRI noise modeling.</li>
+<li>Robust preprocessing via iterative peak detection, shown for noisy data and patients.</li>
+<li>Flexible support of peripheral data formats and noise models (RETROICOR, RVHRCOR).</li>
+<li>Fully automated noise correction and performance assessment for group studies.</li>
+<li><p>Integration in fMRI pre-processing pipelines as SPM Toolbox (Batch Editor GUI).</p>
+<blockquote>
+
+</blockquote></li>
+</ul>
+<h2 id="how-do-i-cite-physio">3. How do I cite PhysIO?</h2>
 <p>The core reference for PhysIO is: <em>The PhysIO Toolbox for Modeling Physiological Noise in fMRI Data</em> (<a href="http://dx.doi.org/10.1016/j.jneumeth.2016.10.019" class="uri">http://dx.doi.org/10.1016/j.jneumeth.2016.10.019</a>)</p>
 <p>Please cite this paper if you use PhysIO in your work. Moreover, this paper is also a good source for more information on PhysIO (see next question).</p>
 <p>A standard snippet to include in your method section could look like the following, assuming you use our specific implementation of RETROICOR, which uses Fourier expansions of different order for the estimated phases of cardiac pulsation (3rd order), respiration (4th order) and cardio-­‐respiratory interactions (1st order) following (Harvey et al., 2008)</p>
@@ -64,15 +79,66 @@ imaging analyses produced by censoring high-motion data points. Hum. Brain Mapp.
 </ul></li>
 <li>Reference Manual (for developers)</li>
 </ul>
-<h2 id="i-am-using-fsl-afni-brainvoyager-etc.-for-my-fmri-analyses.-do-i-need-spm-for-physio-to-work">4. I am using FSL, AFNI, BrainVoyager, etc., for my fMRI Analyses. Do I need SPM for PhysIO to work?</h2>
-<p>No, the basic functionality of PhysIO, i.e. creating nuisance regressors for your GLM analysis, is available in plain Matlab. The following extra functionality related to automatising and assessing noise correction, require the installation of SPM:</p>
+<h2 id="i-am-using-fsl-afni-brainvoyager-etc.-for-my-fmri-analyses.-do-i-need-spm-for-physio-to-work">5. I am using FSL, AFNI, BrainVoyager, etc., for my fMRI Analyses. Do I need SPM for PhysIO to work?</h2>
+<p>No, the basic functionality of PhysIO, i.e. creating nuisance regressors for your GLM analysis, is available in plain Matlab. The following extra functionality related to automatizing and assessing noise correction, require the installation of SPM:</p>
 <ul>
 <li>GUI (SPM Batch Editor)</li>
 <li>Pipeline dependencies (automatic input of realignment parameters, feed-in of multiple regressors file to GLM)</li>
 <li>Model assessment via F-tests and automatic F-map/tSNR report</li>
 <li>Noise-ROIs model (read-in of nifti files via SPM)</li>
 </ul>
-<h2 id="i-cannot-find-the-answer-to-my-question-in-the-faq.-whom-do-i-ask-for-help">5. I cannot find the answer to my question in the FAQ. Whom do I ask for help?</h2>
+<h2 id="i-am-using-device-x-for-physiological-recordings.-does-physio-support-the-physiological-logfile-format-y">6. I am using device X for physiological recordings. Does PhysIO support the physiological logfile format Y?</h2>
+<p>Currently, PhysIO natively supports the following physiological logfile types:</p>
+<ul>
+<li>General Electric</li>
+<li>Philips SCANPHYSLOG files (all versions from release 2.6 to 5.3)</li>
+<li>Siemens VB (files <code>.ecg</code>, <code>.resp</code>, <code>.puls</code></li>
+<li>Siemens VD (files (<code>*_ECG.log</code>, <code>*_RESP.log</code>, <code>*_PULS.log</code>)</li>
+<li>Biopac .mat-export
+<ul>
+<li>assuming the following variables (as columns): <code>data</code>, <code>isi</code>, <code>isi_units</code>, <code>labels</code>, <code>start_sample</code>, <code>units</code></li>
+<li>See <code>tapas_physio_read_physlogfiles_biopac_mat.m</code> for details</li>
+</ul></li>
+</ul>
+<p>Furthermore, physiological recordings can be entered via a <em>custom</em> data format, i.e., providing one text file per device. The files should contain one amplitude value per line. The corresponding sampling interval(s) are provided as a separate parameter in the toolbox.</p>
+<p>If your favourite logfile format is not supported, please contact the developers. We try everything to accomodate the read-in flexibility of the toolbox to your needs.</p>
+<h2 id="i-am-running-the-toolbox-for-a-lot-of-subject-on-a-remote-server-without-graphics.-can-i-somehow-reproduce-the-output-figures-relevant-to-assess-the-data-quality">7. I am running the toolbox for a lot of subject / on a remote server without graphics. Can I somehow reproduce the output figures relevant to assess the data quality?</h2>
+<p>Yes you can, using the toolbox function <code>tapas_physio_review</code>. This function takes the physio-structure as an input argument, which is per default saved as <code>physio.mat</code> in the specified output folder of your batch job.</p>
+<h2 id="how-do-i-interpret-the-various-output-plots-of-the-toolbox">8. How do I interpret the various output plots of the toolbox?</h2>
+<p>Have a look at our publication: <em>The PhysIO Toolbox for Modeling Physiological Noise in fMRI Data</em> (<a href="http://dx.doi.org/10.1016/j.jneumeth.2016.10.019" class="uri">http://dx.doi.org/10.1016/j.jneumeth.2016.10.019</a>)</p>
+<p>The figures there give a good overview of the toolbox output figures.</p>
+<h2 id="i-want-to-access-subjects-physiological-measures-e.g.-heart-rate-or-respiratory-volume-per-time-before-they-enter-the-regressors.-where-can-i-do-that">9. I want to access subject's physiological measures, e.g. heart rate or respiratory volume (per time), before they enter the regressors. Where can I do that?</h2>
+<p>All intermediate data processing steps (e.g. filtering, cropping) of the peripheral data, including the computation of physiologically meaningful time courses, such as heart rate and respiratory volume, are saved in the substructure <code>ons_secs</code> (&quot;onsets in seconds) of the physio-structure mentioned in question 7. This structure is typically saved in a file <code>physio.mat</code>.</p>
+<p><code>physio.ons_secs</code> then contains the different time courses, cropped to the acquisition window synchronized to your fMRI scan (the same values before synchronization/cropping, is found in <code>physio.ons_secs.raw</code>). Here are the most important ones:</p>
+<ul>
+<li><code>ons_secs.t</code> = []; % time vector corresponding to c and r</li>
+<li><code>ons_secs.c</code> = []; % raw cardiac waveform (ECG or PPU)</li>
+<li><code>ons_secs.r</code> = []; % raw respiration amplitude time course</li>
+<li><code>ons_secs.cpulse</code> = []; % onset times of cardiac pulse events (e.g. R-peaks)</li>
+<li><code>ons_secs.fr</code> = []; % filtered respiration amplitude time series</li>
+<li><code>ons_secs.c_sample_phase</code> = []; % phase in heart-cycle when each slice of each volume was acquired</li>
+<li><code>ons_secs.r_sample_phase</code> = []; % phase in respiratory cycle when each slice of each volume was acquired</li>
+<li><code>ons_secs.hr</code> = []; % [nScans,1] estimated heart rate at each scan</li>
+<li><code>ons_secs.rvt</code> = []; % [nScans,1] estimated respiratory volume per time at each scan</li>
+<li><code>ons_secs.c_outliers_high</code> = []; % onset of too long heart beats</li>
+<li><code>ons_secs.c_outliers_low</code> = []; % onsets of too short heart beats</li>
+<li><code>ons_secs.r_hist</code> = []; % histogram of breathing amplitudes</li>
+</ul>
+<p>For a detailed list of all properties and their documentation, read the source code of <code>tapas_physio_new.m</code></p>
+<h2 id="what-is-the-order-of-the-regressor-columns-in-the-multiple-regressors-file">10. What is the order of the regressor columns in the multiple regressors file?</h2>
+<p>This depends on the physiological models (and their order) specified in the <code>model</code>-submodule of physio (or in the batch editor). The general order is outlined in Fig. 7A of the <a href="Main%20PhysIO%20Toolbox%20Paper">http://dx.doi.org/10.1016/j.jneumeth.2016.10.019</a>. The []-brackets indicate the number of regressors:</p>
+<ol>
+<li>RETROICOR cardiac regressors [2 x nOrderCardiac]</li>
+<li>RETROICOR respiratory regressors [2 x nOrderRespiratory]</li>
+<li>RETROICOR cardXResp interaction regressors [4 x nOrderCardiacXRespiratory]</li>
+<li>HRV [nDelaysHRV]</li>
+<li>RVT [nDelaysRVT]</li>
+<li>Noise ROIs (PCA signatures and mean of each region) [nNoiseROIs x (nComponents+1)]</li>
+<li>Other (included other text file) [nColumnsOtherFile]</li>
+<li>Motion [6 or 12 or 24, depending on motion model]</li>
+</ol>
+<p>If any of the models was not specified, the number of regressors is reduced accordingly.</p>
+<h2 id="i-cannot-find-the-answer-to-my-question-in-the-faq.-whom-do-i-ask-for-help">11. I cannot find the answer to my question in the FAQ. Whom do I ask for help?</h2>
 <p>Subscribe to our TAPAS mailing list by clicking <strong>Subscribe</strong> on the left side of <a href="https://sympa.ethz.ch/sympa/info/tapas">this website</a></p>
 <p>Afterwards you can send e-mails with your questions to <code>tapas@sympa.ethz.ch</code>. Both, core developers of PhysIO and experienced users are receiving your e-mail and are eager to help.</p>
 <p>The mailing list also has a searchable archive (click <strong>Archive</strong> on the left of above-mentioned website), where you might already find the answer to your question.</p>
