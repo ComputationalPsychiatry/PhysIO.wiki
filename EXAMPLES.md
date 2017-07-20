@@ -1,7 +1,7 @@
 Example Datasets for PhysIO
 ===========================
 
-The following datasets are available and can be downloaded with the toolbox in a specific repository [][https://tnurepository.ethz.ch/physio/physio-examples](`physio-examples`) which can be cloned from `git@tnurepository.ethz.ch:physio/physio-examples.git`.
+The following datasets are available and can be downloaded with the toolbox in a specific [`physio-examples`](https://tnurepository.ethz.ch/physio/physio-examples) repository, which can be cloned from `git@tnurepository.ethz.ch:physio/physio-examples.git`.
 
 Besides the raw physiological logfiles, each example contains example scripts to run physio as 
 - SPM job (`*spm_job.mat`)
