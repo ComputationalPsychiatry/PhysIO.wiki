@@ -91,7 +91,7 @@ imaging analyses produced by censoring high-motion data points. Hum. Brain Mapp.
 * Reference Manual (for developers)
 
 
-5. I am using FSL, AFNI, BrainVoyager, etc., for my fMRI Analyses. Do I need SPM for PhysIO to work?
+5. I am using FSL, AFNI, BrainVoyager, etc., for my fMRI analyses. Do I need SPM for PhysIO to work?
 ----------------------------------------------------------------------------------------------------
 
 No, the basic functionality of PhysIO, i.e. creating nuisance regressors for your GLM analysis, is available in plain Matlab. The following extra functionality related to automatizing and assessing noise correction, require the installation of SPM:
