@@ -1,5 +1,5 @@
-Wiki Main Page
-==============
+PhysIO Wiki Main Page
+=====================
 
 Several documentation files are provided with this toolbox, and are linked in this wiki. They have the extension .md (markdown), i.e. are plain text files, but can be conveniently viewed online as the github/gitlab Wiki.
 You can find them in `physio/docs`.
