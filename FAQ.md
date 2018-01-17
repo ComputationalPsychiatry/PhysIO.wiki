@@ -83,7 +83,7 @@ imaging analyses produced by censoring high-motion data points. Hum. Brain Mapp.
 -------------------------------------------------
 
 * The [paper](http://dx.doi.org/10.1016/j.jneumeth.2016.10.019) describing its structure, objective and modules
-* [README.md](https://tnurepository.ethz.ch/physio/physio-public/blob/master/README.md) in the main folder when downloading
+* [README.md](https://gitlab.ethz.ch/physio/physio-doc/blob/master/README.md) in the main folder when downloading
     - For help on installation and getting started
 * Quickstart
     - PDF (or markdown .md file)
@@ -201,11 +201,28 @@ If your F-contrast results differ or are absent, have a look at the *Diagnostic 
 Other than that, scan timing synchronisation is a major source of error, so always check the *Cutout actual scans* plot, whether the curves and scan events, TR etc. make sense.
 
 
-12. I cannot find the answer to my question in the FAQ. Whom do I ask for help?
+12. Philips: I would like to use the gradient log for timing synchronization, but how do I set the thresholds?
+-----------------------------------------------------------------------------------------------------------------------
+
+Have a look at the following figure:
+
+![](images/FigureS1_GradientLogThresholds.png)
+
+This figure can be found as [figure S1](https://www.sciencedirect.com/science/article/pii/S016502701630259X#sec0125) in the supplementary material of our [paper](https://doi.org/10.1016/j.jneumeth.2016.10.019).
+
+
+13. I cannot find the answer to my question in the FAQ. Whom do I ask for help?
 ------------------------------------------------------------------------------
+We are very happy to provide support on how to use the PhysIO Toolbox. However, 
+as every researcher, we only have a limited amount of time. So please excuse, if 
+we might not provide a detailed answer to your request, but just some general 
+pointers and templates. Before you contact us, please try the following:
 
-Subscribe to our TAPAS mailing list by clicking **Subscribe** on the left side of [this website]( <https://sympa.ethz.ch/sympa/info/tapas>)
+1. A first look at the [FAQ](https://gitlab.ethz.ch/physio/physio-doc/wikis/FAQ) 
+   (which is frequently extended) might already answer your questions.
+2. A lot of questions have also been discussed on our mailinglist 
+   [tapas@sympa.ethz.ch](https://sympa.ethz.ch/sympa/info/tapas), 
+   which has a searchable [archive](https://sympa.ethz.ch/sympa/arc/tapas).
+3. For new requests, we would like to ask you to submit them as 
+   [issues](https://github.com/translationalneuromodeling/tapas/issues) on our github release page for TAPAS.
 
-Afterwards you can send e-mails with your questions to `tapas@sympa.ethz.ch`. Both, core developers of PhysIO and experienced users are receiving your e-mail and are eager to help. 
-
-The mailing list also has a searchable archive (click **Archive** on the left of above-mentioned website), where you might already find the answer to your question.
