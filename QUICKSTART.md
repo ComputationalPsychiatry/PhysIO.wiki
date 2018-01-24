@@ -6,6 +6,14 @@ Purpose
 
 This page provides simple walk-throughs of the SPM Batch Editor GUI, the scripts to run the main examples, and the most common output plots of the PhysIO Toolbox.
 
+
+Requirements
+------------
+
+- Download the latest PhysIO Toolbox version from the [TAPAS software release page](https://github.com/translationalneuromodeling/tapas/releases) on GitHub.
+- Download the `physio-examples` repository of the PhysIO Toolbox from our [TNU website](https://www.tnu.ethz.ch/en/software/tapas/data.html)
+
+
 One-Page-Quickstart (with SPM)
 ------------------------------
 
