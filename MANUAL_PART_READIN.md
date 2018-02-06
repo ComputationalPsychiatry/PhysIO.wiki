@@ -28,6 +28,27 @@ LogStopMPCUTime:  47652240
 
 ## CMRR Sequence
 
-The CMRR sequence on VD/VE also allows the automatic recording of physiological log files (to be selected in the sequence special card). For more information have a look at the [manual](https://www.cmrr.umn.edu/multiband/) There were a few iterations, an example of the current format (December 2017) is given below. The physiological traces are stored in logFileName_PULS.log, logFileName_RESP, logFileName_ECG.log. Timing information is stored in logFileName_Info.log an external trigger events in logFileName_EXT.log.
+The CMRR sequence on VD/VE also allows the automatic recording of physiological log files (to be selected in the sequence special card). For more information have a look at the [manual](https://www.cmrr.umn.edu/multiband/). There were a few iterations, an example of the current format (December 2017, Release 016a) is given below. The physiological traces are stored in logFileName_PULS.log, logFileName_RESP, logFileName_ECG.log. Timing information is stored in logFileName_Info.log an external trigger events in logFileName_EXT.log.
 
-``
+`UUID        = 7a16ea95-ac36-4ee3-9b76-bbb686ac07ca
+ScanDate    = 20171206_150609
+LogVersion  = EJA_1
+LogDataType = ACQUISITION_INFO
+NumSlices   = 48
+NumVolumes  = 30
+NumEchoes   = 3
+
+VOLUME   SLICE   ACQ_START_TICS  ACQ_FINISH_TICS  ECHO
+
+     0       0         21754755         21754762     0
+     0      12         21754755         21754762     0
+     0      24         21754755         21754762     0
+     0      36         21754755         21754762     0
+     0       0         21754763         21754770     1
+     0      12         21754763         21754770     1
+     0      24         21754763         21754770     1
+     0      36         21754763         21754770     1
+     0       0         21754771         21754779     2
+     0      12         21754771         21754779     2
+     0      24         21754771         21754779     2
+     0      36         21754771         21754779     2`
