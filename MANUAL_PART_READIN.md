@@ -1,6 +1,6 @@
 # Siemens
 
-## Manual Recording
+### Manual Recording
 
 Physiological data collection on the Siemens scanners uses the physiological monitoring unit (PMU). The initial sampling is performed at 400 Hz, but through the PMU buffer the effective sampling intervals are ECG: 2.5 ms, RESP: 20 ms, PULS: 20 ms and EXT: 5 ms.
 
