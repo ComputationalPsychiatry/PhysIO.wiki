@@ -89,3 +89,37 @@ ACQ_TIME_TICS  CHANNEL  VALUE  SIGNAL
 ```
 
 PhysIO uses the logFileName_Info.log to synchronize the physiological traces with the data acquisition. Note that the reference slice does not yet take into account the multiband slice ordering, but just assumes an even distribution. Older version of the CMRR sequence produced slightly different output files, which might work. Please log an issue if you have a very different format that is not supported.
+
+# Human Connectome Project
+
+Disclaimer: Most of the information below is a best guess from the developers, but without any guarantee of accuracy.
+
+The physiological log file (*paradigm*_Physio_log.txt) distributed with the Human Connectome Project data contains respiratory and puls-oximeter data in one file. The first column marks when data acquisition is performed, the second and third contain the respiratory and puls-oximeter traces, respectively. The files are written at a sampling rate of 400Hz and start and end with the scan. PhysIO does provide a reader, you just ned to select the appropriate option in the file format tab. An example is provided below:
+
+```
+1	1904	1756
+1	1904	1756
+1	1907	1754
+1	1904	1756
+1	1907	1756
+1	1907	1756
+1	1907	1758
+1	1907	1760
+1	1910	1760
+1	1907	1762
+1	1907	1762
+1	1904	1764
+1	1907	1766
+1	1904	1766
+1	1907	1768
+1	1907	1768
+1	1904	1768
+1	1904	1770
+1	1904	1770
+1	1904	1772
+1	1904	1772
+1	1904	1776
+1	1904	1776
+1	1904	1778
+1	1904	1780
+```
