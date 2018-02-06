@@ -94,7 +94,7 @@ PhysIO uses the logFileName_Info.log to synchronize the physiological traces wit
 
 Disclaimer: Most of the information below is a best guess from the developers, but without any guarantee of accuracy.
 
-The physiological log file (*paradigm*_Physio_log.txt) distributed with the Human Connectome Project data contains respiratory and puls-oximeter data in one file. The first column marks when data acquisition is performed, the second and third contain the respiratory and puls-oximeter traces, respectively. The files are written at a sampling rate of 400Hz and start and end with the scan. PhysIO does provide a reader, you just ned to select the appropriate option in the file format tab. An example is provided below:
+The physiological log file (*paradigm*_Physio_log.txt) distributed with the Human Connectome Project data contains respiratory and puls-oximeter data in one file. The first column marks when data acquisition is performed, the second and third contain the respiratory and puls-oximeter traces, respectively. The files are written at a sampling rate of 400Hz and start and end with the scan. PhysIO does provide a reader, you just need to select the appropriate option in the file format tab. An example is provided below:
 
 ```
 1	1904	1756
