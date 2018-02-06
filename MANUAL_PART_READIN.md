@@ -28,6 +28,6 @@ LogStopMPCUTime:  47652240
 
 ## CMRR Sequence
 
-The CMRR sequence on VD/VE also allows the automatic recording of physiological log files (to be selected in the sequence special card).  There were a few iterations, an example of the current format (December 2017) is given below. The physiological traces are stored in logFileName_PULS.log, logFileName_RESP, logFileName_ECG.log. Timing information is stored in logFileName_Info.log an external trigger events in logFileName_EXT.log.
+The CMRR sequence on VD/VE also allows the automatic recording of physiological log files (to be selected in the sequence special card). For more information have a look at the [manual](https://www.cmrr.umn.edu/multiband/) There were a few iterations, an example of the current format (December 2017) is given below. The physiological traces are stored in logFileName_PULS.log, logFileName_RESP, logFileName_ECG.log. Timing information is stored in logFileName_Info.log an external trigger events in logFileName_EXT.log.
 
 ``
