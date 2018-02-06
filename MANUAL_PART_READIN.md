@@ -6,7 +6,7 @@ Physiological data collection on the Siemens scanners uses the physiological mon
 
 There are several ways to control the physiological data collection. The 'manual' version is available on all platforms. It uses the telnet mpcu/ideacmdtool to manually start and stop the log file acquisition. The log files (logFileName.ecg, logFileName.resp, logFileName.puls, logFileName.ext) are stored in \MedCom\log. More details on how to record these data can be found [here] (https://cfn.upenn.edu/aguirre/wiki/public:pulse-oximetry_during_fmri_scanning) or in the "Other Miscellaneous Topics" slides from the IDEA course.
 
-An example of a .puls logfile is given below. The data are stored in one long line. The text contained between 5002 and 6002 forms the header, and the text between 5003 and 6003 the footer. Important information in the footer is the LogStartMDHTime and the LogStopMDHTime (in ms since midnight), which can be used to synchronize the logfiles with the dicom images using the AcquisitionTime in the dicom header (in hhmmss.ms). The values 5000 and 6000 are inserted into the signal trace and indicate trigger events. Note that only the modality which is selected to be displayed during the acquisition will be triggered.
+An example of a .puls logfile is given below. The data are stored in one long line. The text contained between 5002 and 6002 forms the header, and the text between 5003 and 6003 the footer. Important information in the footer is the LogStartMDHTime and the LogStopMDHTime (in ms since midnight), which can be used to synchronize the logfiles with the dicom images using the AcquisitionTime in the dicom header (in hhmmss.ms). The values 5000 and 6000 are inserted into the signal trace and indicate trigger events. Note that only the modality which is selected to be displayed during the acquisition will have triggers.
 
 `1 2 40 280 5002 Logging PULSE signal: reduction factor = 1, PULS_SAMPLES_PER_SECOND = 50; PULS_SAMPLE_INTERVAL = 20000 6002 1653 1593 1545 1510 1484 ...
 ACQ FINISHED
@@ -27,3 +27,7 @@ LogStopMPCUTime:  47652240
 6003`
 
 ## CMRR Sequence
+
+The CMRR sequence on VD/VE also allows the automatic recording of physiological log files (to be selected in the sequence special card).  There were a few iterations, an example of the current format (December 2017) is given below. The physiological traces are stored in logFileName_PULS.log, logFileName_RESP, logFileName_ECG.log. Timing information is stored in logFileName_Info.log an external trigger events in logFileName_EXT.log.
+
+``
