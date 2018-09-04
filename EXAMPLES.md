@@ -87,6 +87,12 @@ https://github.com/translationalneuromodeling/tapas/issues/6#issuecomment-361001
 
 You will have to download the dataset from the [HCP](https://db.humanconnectome.org/) yourself, we just provide the matlab batches here.
 
+For consistency with the other example files, the batch files have been renamed compared to the blog entry:
+
+- 
+-
+-
+
 Siemens - VD/VE Tics
 --------------------
 
@@ -97,3 +103,11 @@ You will recognize this file format via the extensions `_Info.log` (or `_Acquisi
 Most modern Siemens scanners, such as the Prisma or 7T Tera, use this format.
 
 There are a couple of variants for this format around (e.g., with the WIP Multiband Protocol that is distributed to multiple sites), and PhysIO tries to support all of them. 
+
+### PPU 3T ###
+
+Courtesy of Saskia Bollmann, Centre for Advanced Imaging, University of Queensland, Brisbane, Australia
+
+Pulse oximetry and breathing belt data, Siemens Prisma 3T, logfile version `EJA_1`, multi-echo fMRI (3 echoes)
+
+The UUID and date/time stamps were altered for anonymization.
