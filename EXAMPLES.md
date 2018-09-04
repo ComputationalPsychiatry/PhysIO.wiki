@@ -64,7 +64,9 @@ challenging, stemming from a patient population.
 Siemens - VB
 -------------
 
-This is the older Siemens log file format, which is part of software release *VB*, and can be determined by the file extensions `.resp`, `.ecg`, `.puls`, in combination with an optional `.dcm` DICOM header file for the first acquired volume.
+Siemens has different physiological logfile formats, for which examples are provided here. A detailed description of these formats is on a different [wiki page](MANUAL_PART_READIN).
+
+This is the older Siemens log file format (also available via *manual recording*), which is part of software release *VB*, and can be determined by the file extensions `.resp`, `.ecg`, `.puls`, in combination with an optional `.dcm` DICOM header file for the first acquired volume.
 
 A lot of 7T scanners still use this format.
 
