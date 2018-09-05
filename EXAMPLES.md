@@ -1,12 +1,30 @@
 Example Datasets for PhysIO
 ===========================
 
-The following datasets are available and can be downloaded with the toolbox in a specific [`physio-examples`](https://tnurepository.ethz.ch/physio/physio-examples) repository, which can be cloned from `git@tnurepository.ethz.ch:physio/physio-examples.git`.
+The following datasets are available to explore the read-in and modeling capabilities of PhysIO. They can be downloaded by running the function `tapas_download_example_data()` in Matlab, which is located in the `misc` subfolder of the `tapas` folder you downloaded.
 
-Besides the raw physiological logfiles, each example contains example scripts to run physio as 
+Afterwards, the examples can be found in `tapas/examples/<tapasVersion>/PhysIO` as different subfolders (`vendor/device`) and shall be run directly from within these individual folders.
+
+Besides the raw physiological logfiles, each example contains example scripts to run PhysIO as 
 - SPM job (`*spm_job.mat`)
 - editable SPM job (`*spm_job.m`)
 - plain matlab script (`*matlab_script.m`)
+
+
+General Electric
+-----------------
+
+### PPU 3T ###
+
+Courtesy of Steffen Bollmann, Kinderspital Zurich and ETH Zurich
+
+PPU (finger plethysmograph) and breathing belt, General Electric 3T
+scanner
+
+Description: Similar to PPU, but acquired on a GE system with two
+separate output logfiles for pulse oximetry and breathing amplitude,
+sampled with 40 Hz. The quality of the signal is particularly
+challenging, stemming from a patient population.
 
 
 Philips
@@ -46,20 +64,6 @@ Description: Similar to ECG3T, but a plethysmograph instead of an ECG
 was used to monitor the cardiac pulsation. Example shows how to extract
 heart and breathing rate.
 
-General Electric
------------------
-
-### PPU 3T ###
-
-Courtesy of Steffen Bollmann, Kinderspital Zurich and ETH Zurich
-
-PPU (finger plethysmograph) and breathing belt, General Electric 3T
-scanner
-
-Description: Similar to PPU, but acquired on a GE system with two
-separate output logfiles for pulse oximetry and breathing amplitude,
-sampled with 40 Hz. The quality of the signal is particularly
-challenging, stemming from a patient population.
 
 Siemens - VB
 -------------
