@@ -87,7 +87,7 @@ https://github.com/translationalneuromodeling/tapas/issues/6#issuecomment-361001
 
 If you download the whole dataset (including functional image files), this example with the additional batches mentioned below also demonstrates how to use the toolbox for model assessment using statistical maps (F-contrasts).
 
-### HCP, Subject 178748
+### HCP (Subject 178748)
 
 You will have to download the dataset from the [HCP](https://db.humanconnectome.org/) yourself, we just provide the matlab batches and the physiological logfile `tfMRI_MOTOR_LR_Physio_log.txt` here.
 

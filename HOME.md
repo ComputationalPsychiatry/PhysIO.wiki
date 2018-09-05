@@ -13,9 +13,9 @@ List of current Wiki files
 - [FAQ](FAQ): Frequently asked questions (for users) (also frequently updated!)
 - [QUICKSTART](QUICKSTART): Example script and how to use it on test data, Intro to Batch Editor GUI
 - [EXAMPLES](EXAMPLES): List and explanation of all examples available for download
-- [MANUAL](MANUAL): Detailed overview of the toolbox functionality, following its modular structure
-    - *These pages are under construction, therefore also check the `physio/docs/QuickStart_PhysIO_Toolbox.pdf` for now, which contains a slightly out-dated, but in principle valid documentation of the toolbox structure*
+- Manual: Detailed overview of the toolbox functionality, sub-pages following its modular structure
     - [Read-In of Logfiles](MANUAL_PART_READIN)
+    - *The following pages are under construction*
     - **TODO** [Preprocessing Physiological Data](MANUAL_PART_PREPROC)
     - **TODO** [Physiological Noise Modeling](MANUAL_PART_MODEL)
     - **TODO** [Performance Assessment](MANUAL_PART_ASSESS)
