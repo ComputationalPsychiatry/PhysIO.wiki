@@ -1,7 +1,7 @@
 Example Datasets for PhysIO
 ===========================
 
-The following datasets are available to explore the read-in and modeling capabilities of PhysIO. They can be downloaded by running the function `tapas_download_example_data()` in Matlab, which is located in the `misc` subfolder of the `tapas` folder you downloaded.
+The following datasets are available to explore the read-in and modeling capabilities of PhysIO. They can be downloaded by running the function `tapas_download_example_data()` in Matlab, which is located in the `misc` subfolder of the TAPAS software release you downloaded (probably [here](https://translationalneuromodeling.github.io/tapas/#download)).
 
 Afterwards, the examples can be found in `tapas/examples/<tapasVersion>/PhysIO` as different subfolders (`vendor/device`) and shall be run directly from within these individual folders.
 
