@@ -110,7 +110,7 @@ This is the most recent logfile format of Siemens, included in Software releases
 
 You will recognize this file format via the extensions `_Info.log` (or `_AcquisitionInfo.log`), `_RESP.log`, `_ECG.log` and `_PULS.log`. Sometimes, it is also written into the DICOM header (`.dcm`) file of your functional data directly. In this case, use [extractCMRRPhysio.m](https://github.com/CMRR-C2P/MB) to convert it to the above separate files before using PhysIO.
 
-Most modern Siemens scanners, such as the Prisma or 7T Tera, use this format.
+Most modern Siemens scanners, such as the Prisma or 7T Terra, use this format.
 
 There are a couple of variants for this format around (e.g., with the WIP Multiband Protocol that is distributed to multiple sites), and PhysIO tries to support all of them. 
 
