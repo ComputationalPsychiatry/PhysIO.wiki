@@ -1,3 +1,20 @@
+# BioPac
+
+## Mat-file Export (`.mat`)
+
+## Single Text File Export (`.txt`)
+
+```
+RESP - RSP100C	GSR - EDA100C-MRI	PPG - PPG100C	Marker
+-0.949402	-0.00610382	0.0134277	0
+-0.949402	-0.00610382	0.0134277	0
+...
+-0.951233	-0.00915558	0.0204468	11
+-0.951233	-0.00915558	0.0204468	11
+-0.953064	-0.0122073	0.0259399	0
+...
+```
+
 # Custom
 
 If you have logfile data from any other vendor than the ones specified below, you may still use it with PhysIO:
