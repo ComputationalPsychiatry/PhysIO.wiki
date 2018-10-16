@@ -8,6 +8,8 @@
 
 [Examples](EXAMPLES.md)
 
-[Changelog/Versions](CHANGELOG.md)
+[Technical Documentation: Read-in](MANUAL_PART_READIN.md)
+
+[Version History (Changelog)](CHANGELOG.md)
 
 [License](LICENSE.md)
