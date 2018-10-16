@@ -1,6 +1,8 @@
 # BioPac
 
 ## Mat-file Export (`.mat`)
+- assuming the following variables (as columns): `data`, `isi`, `isi_units`, `labels`, `start_sample`, `units`
+- See `tapas_physio_read_physlogfiles_biopac_mat.m` for details
 
 ## Single Text File Export (`.txt`)
 
@@ -56,7 +58,7 @@ If you have logfile data from any other vendor than the ones specified below, yo
 - tabular text (ascii) format, different columns for ECG, pulse oximetry and breathing data
     - additionally, trigger events and gradient timecourses are logged, and can be used for synchronization by the toolbox
 
-    ```
+```
 ## <YourScannerLocation>, Release r32 (SWID 77)
 ## Mon 01-01-2011 12:00:01
 ## 2628 1214 775 387 -1024 -323 -780 -274 0
@@ -67,7 +69,7 @@ If you have logfile data from any other vendor than the ones specified below, yo
 -533 251  -560 -68  0 -745  0 0 0 0000
 -571 219  -592 -104  0 -745  0 0 0 0000
 -606 190  -623 -139  0 -745  0 0 0 0000
-    ```
+```
 - fixed sampling rate (2 ms for cable connection, 1/496 ms for Wi-Fi devices)
 
 
