@@ -11,6 +11,34 @@ Besides the raw physiological logfiles, each example contains example scripts to
 - plain matlab script (`*matlab_script.m`)
 
 
+Brain Imaging Data Structure (BIDS)
+-----------------------------------
+
+### CPULSE 3T ###
+
+Courtesy of Hrvoje Stojic, Max Planck UCL Centre for Computational Psychiatry
+and Ageing Research, University College London
+
+Vendor-computed (software: Spike2) cardiac pulse events from PPU (finger
+plethysmograph) data, Siemens 3T scanner, Multiband CMRR sequence
+
+Description: This datasets contains the (compressed) tab-separated value
+(`.tsv.gz`) files as well as the meta-file (`.json`) holding sampling rate of
+the physiological recording, and its relative onset to scanning, in adherence
+with the [BIDS standard for peripheral recordings
+files](https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/04-physiological-and-other-continous-recordings.html).
+
+### PPU 3T ###
+
+Courtesy of Hrvoje Stojic, Max Planck UCL Centre for Computational Psychiatry
+and Ageing Research, University College London
+
+PPU (finger plethysmograph) and breathing belt, Siemens 3T scanner, Nultiband CMRR sequence
+
+Description: Similar to CPULSE3T (same acquisition system), but now with analog
+data instead of vendor-detected pulses, data from different subject
+
+
 General Electric
 -----------------
 
