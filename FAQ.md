@@ -104,7 +104,7 @@ Currently, PhysIO natively supports the following physiological logfile types:
 
 - Brain Imaging Data Structure (BIDS)
     - [Standard for peripheral recordings]
-    (https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/04-physiological-and-other-continous-recordings.html)
+    (https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/06-physiological-and-other-continous-recordings.html)
     - both raw physiological traces and pre-computed pulse events are
     supported
 - BioPac formats

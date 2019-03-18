@@ -26,7 +26,7 @@ Description: This datasets contains the (compressed) tab-separated value
 (`.tsv.gz`) files as well as the meta-file (`.json`) holding sampling rate of
 the physiological recording, and its relative onset to scanning, in adherence
 with the [BIDS standard for peripheral recordings
-files](https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/04-physiological-and-other-continous-recordings.html).
+files](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/06-physiological-and-other-continous-recordings.html).
 
 ### PPU 3T ###
 
