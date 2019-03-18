@@ -81,15 +81,14 @@ If you have logfile data from any other vendor than the ones specified below, yo
 - Very similar to custom format
 - One text file each for ECG, pulse oximetry and respiratory data, e.g., `ECGData_epiRT_phys_0921201215_38_08` or `RespData_epiRT_phys_0921201215_38_08`
 - One amplitude entry per line, e.g.,
-
-    ```
+```
  2626
  2649
  2673
  2699
  2727
  2755
-    ```
+```
 - sampling rate is determined as a setting beforehand, has to be noted manually (not in log file)
 
 
