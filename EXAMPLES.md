@@ -107,7 +107,7 @@ Siemens - VB
 
 Siemens has different physiological logfile formats, for which examples are provided here. A detailed description of these formats is on a different [wiki page](MANUAL_PART_READIN).
 
-This is the older Siemens log file format (also available via *manual recording*), which is part of software release *VB*, and can be determined by the file extensions `.resp`, `.ecg`, `.puls`, in combination with an optional `.dcm` DICOM header file for the first acquired volume.
+This is the older Siemens log file format (also available via *manual recording*), which is part of software release *VB*, and can be determined by the file extensions `.resp`, `.ecg`, `.puls`, in combination with an optional `.dcm` DICOM header file for the first (or last) acquired volume.
 
 A lot of 7T scanners still use this format.
 
@@ -118,6 +118,15 @@ Courtesy of Miriam Sebold, Charite Berlin, and Quentin Huys, TNU Zurich
 4-electrode ECG data, Siemens 3T scanner
 
 Description: Similar to ECG 3T, but acquired on a Siemens system with only one logfile for ECG data. The quality of the signal is challenging, stemming from a patient population.
+
+### PPU3T (Sync First and Sync Last) ###
+
+Courtesy of Alexander Ritter, University of Jena, Germany
+
+Siemens 3T pulse oximetry and respiratory bellows data from a complete scan session of a healthy volunteer, plus the DICOM header file of the first and last (382nd) volume of an fMRI run, respectively.
+
+This showcases scan timing synchronization using the DICOM timestamps in an intricate case, where the physiological logfile spans the whole scan session (and not only the fMRI run). See [TAPAS github issue #55](https://github.com/translationalneuromodeling/tapas/issues/55) for further details.
+
 
 Siemens - HCP
 -------------
