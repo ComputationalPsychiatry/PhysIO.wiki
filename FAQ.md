@@ -279,8 +279,13 @@ Before you ask us directly, there are two simple ways to find out more about the
 - In SPM, you can use the Batch Editor as a Help GUI directly. If you open or create a TAPAS PhysIO Batch and click on any parameter, there will be useful information about its meaning and suitable values in the help window, located in the lower part of the Batch Editor.
 - Within Matlab, type `edit tapas_physio_new`. This constructor function lists all parameters of the physio-structure with inline comments on their purpose and possible values.
 
+## 15. I don't have Matlab, can I still use the PhysIO Toolbox?
 
-## 15. I cannot find the answer to my question in the FAQ. Whom do I ask for help?
+Yes, our friends at [NeuroDesk](https://neurodesk.github.io/) provide a docker container that contains the latest standalone version of SPM with inbuilt PhysIO. NeuroDesk runs in a browser and on any major operating system, and no Matlab license is required. For more details on PhysIO in NeuroDesk, check out their [Tutorials](https://neurodesk.github.io/tutorials/) on functional imaging.
+
+Internally, this is using a compiled version of SPM with PhysIO. Contact us if you want to compile SPM with PhysIO yourself - for example, to deploy your own modifications of PhysIO to collaborators without Matlab.
+
+## 16. I cannot find the answer to my question in the FAQ. Whom do I ask for help?
 
 We are very happy to provide support on how to use the PhysIO Toolbox. However, 
 as every researcher, we only have a limited amount of time. So please excuse, if 
