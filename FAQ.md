@@ -313,8 +313,8 @@ pointers and templates. Before you contact us, please try the following:
 
 1. A first look at the [FAQ](https://gitlab.ethz.ch/physio/physio-doc/wikis/FAQ) 
    (which is frequently extended) might already answer your questions.
-2. A lot of questions have also been discussed on our mailinglist 
+2. For older versions of PhysIO, a lot of questions have been discussed on our now defunct mailinglist 
    [tapas@sympa.ethz.ch](https://sympa.ethz.ch/sympa/info/tapas), 
-   which has a searchable [archive](https://sympa.ethz.ch/sympa/arc/tapas).
+   but its [archive](https://sympa.ethz.ch/sympa/arc/tapas) is still searchable.
 3. For new requests, we would like to ask you to submit them as 
-   [issues](https://github.com/translationalneuromodeling/tapas/issues) on our github release page for TAPAS.
+   [issues](https://github.com/translationalneuromodeling/tapas/issues) on our GitHub page for TAPAS.
