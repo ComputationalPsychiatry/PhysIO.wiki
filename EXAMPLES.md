@@ -33,10 +33,19 @@ files](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-
 Courtesy of Hrvoje Stojic, Max Planck UCL Centre for Computational Psychiatry
 and Ageing Research, University College London
 
-PPU (finger plethysmograph) and breathing belt, Siemens 3T scanner, Nultiband CMRR sequence
+PPU (finger plethysmograph) and breathing belt, Siemens 3T scanner, Multiband CMRR sequence
 
 Description: Similar to CPULSE3T (same acquisition system), but now with analog
 data instead of vendor-detected pulses, data from different subject
+
+### PPU 3T Separate Files ###
+
+Courtesy of Alexandre Sayal CIBIT, University of Coimbra
+
+PPU (finger plethysmograph) and breathing belt, Siemens 3T scanner, Multiband CMRR sequence
+
+Description: Similar to PPU 3T, but two separate BIDS files for cardiac and respiratory recordings, because of differing sampling rate (5 vs 20 ms). Externally converted from `SIEMENS_VD/PPU3T_For_BIDS` example below.
+
 
 
 General Electric
@@ -165,5 +174,16 @@ There are a couple of variants for this format around (e.g., with the WIP Multib
 Courtesy of Saskia Bollmann, Centre for Advanced Imaging, University of Queensland, Brisbane, Australia
 
 Pulse oximetry and breathing belt data, Siemens Prisma 3T, logfile version `EJA_1`, multi-echo fMRI (3 echoes)
+
+The UUID and date/time stamps were altered for anonymization.
+
+
+### PPU 3T Separate Files ###
+
+Courtesy of Alexandre Sayal CIBIT, University of Coimbra
+
+PPU (finger plethysmograph) and breathing belt, Siemens 3T scanner, Multiband CMRR sequence
+
+Description: Raw data that was used to convert to two separate BIDS files above (`BIDS/PPU3T_Separate_Files`) for cardiac and respiratory recordings, because of differing sampling rate (5 vs 20 ms). 
 
 The UUID and date/time stamps were altered for anonymization.
