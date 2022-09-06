@@ -106,7 +106,7 @@ Description: This data covering a complete scan session of a healthy volunteer s
 
 ### ECG 3T - Logversion 3
 
-Courtesy of Shahin Safa, see [github issue 204](https://github.com/translationalneuromodeling/tapas/issues/204#issuecomment-1199746718)
+Courtesy of Shahin Safa, see [TAPAS GitHub issue 204](https://github.com/translationalneuromodeling/tapas/issues/204#issuecomment-1199746718)
 
 4-electrode ECG data, Siemens scanner, logfile version 3 corresponding respiratory data: [Resp 3T - Logversion 1](#resp-3t-logversion-1)
 
@@ -114,7 +114,7 @@ Description: This is an fMRI study on the auditory system of the brain, which ex
 
 ### Resp 3T - Logversion 1
 
-Courtesy of Shahin Safa, see [github issue 204](https://github.com/translationalneuromodeling/tapas/issues/204#issuecomment-1199746718)
+Courtesy of Shahin Safa, see [TAPAS GitHub issue 204](https://github.com/translationalneuromodeling/tapas/issues/204#issuecomment-1199746718)
 
 Respiratory bellows data, Siemens scanner, logfile version 1 corresponding cardiac data: [ECG 3T - Logversion 3](#ecg-3t-logversion-3)
 
