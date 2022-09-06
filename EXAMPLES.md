@@ -18,7 +18,7 @@ Courtesy of Hrvoje Stojic, Max Planck UCL Centre for Computational Psychiatry an
 
 Vendor-computed (software: Spike2) cardiac pulse events from PPU (finger plethysmograph) data, Siemens 3T scanner, Multiband CMRR sequence
 
-Description: This datasets contains the (compressed) tab-separated value (`.tsv.gz`) files as well as the meta-file (`.json`) holding sampling rate of the physiological recording, and its relative onset to scanning, in adherence with the [BIDS standard for peripheral recordings files](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/06-physiological-and-other-continous-recordings.html).
+Description: This datasets contains the (compressed) tab-separated value (`.tsv.gz`) files as well as the meta-file (`.json`) holding sampling rate of the physiological recording, and its relative onset to scanning, in adherence with the [BIDS standard for peripheral recordings files](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/06-physiological-and-other-continuous-recordings.html).
 
 ### PPU 3T
 
@@ -86,7 +86,7 @@ Siemens has different physiological logfile formats, for which examples are prov
 
 This is the older Siemens log file format (also available via _manual recording_), which is part of software release _VB_, and can be determined by the file extensions `.resp`, `.ecg`, `.puls`, in combination with an optional `.dcm` DICOM header file for the first (or last) acquired volume.
 
-A lot of 7T scanners still use this format, but it is also the default on modern 3T systems, if you don't have C2P sequences for fMRI (e.g., from CMRR) or WIPs from Siemens (see [below](#siemens-vd-ve-tics)).
+A lot of 7T scanners still use this format, but it is also the default on modern 3T systems, if you don't have C2P sequences for fMRI (e.g., from CMRR) or WIPs from Siemens (see [below](#siemens-vdve-tics)).
 
 ### ECG 3T
 
