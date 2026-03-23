@@ -1,10 +1,7 @@
 PhysIO Wiki Main Page
 =====================
 
-This Wiki contains the most up-to date User Guide to the PhysIO Toolbox. It is most conveniently viewed online with gitlab-formatting. Its content can also be retrieved offline after downloading the toolbox, in folder `physio/wikidocs` as
-- plain text `.md` markdown files
-- as single HTML and PDF  file: `documentation.{html,pdf}`
-
+This Wiki contains the most up-to date User Guide to the PhysIO Toolbox. It is most conveniently viewed online with markdown-formatting on GitHub.
 
 List of current Wiki files
 --------------------------
@@ -28,9 +25,8 @@ Other sources of Documentation
 Documentation for this toolbox is also provided in the following forms:
 
 1. Overview and guide to further documentation: README.md and CHANGELOG.md
-    - [README.md](https://gitlab.ethz.ch/physio/physio-doc/blob/master/README.md): purpose, installation, getting started, pointer to more help
-    - [CHANGELOG.md](https://gitlab.ethz.ch/physio/physio-doc/blob/master/CHANGELOG.md): List of all toolbox versions and the respective release notes, 
-      i.e. major changes in functionality, bugfixes etc.
+    - [README.md](https://github.com/ComputationalPsychiatry/PhysIO/blob/master/README.md): purpose, installation, getting started, pointer to more help
+    - [CHANGELOG.md](https://github.com/ComputationalPsychiatry/PhysIO/blob/master/CHANGELOG.md): List of all toolbox versions and the respective release notes, i.e. major changes in functionality, bugfixes etc.
 
 2. Within SPM: All toolbox parameters and their settings are explained in the 
    Help Window of the SPM Batch Editor
@@ -40,4 +36,4 @@ Documentation for this toolbox is also provided in the following forms:
     - starting point for all parameters (comments within file): `edit tapas_physio_new` 
     - also useful for developers (technical documentation)
 
-4. Scientific Documentation: Our [paper](https://doi.org/10.1016/j.jneumeth.2016.10.019) on the PhysIO Toolbox explains both the scientific background on physiological noise modeling, as well as the modular structure of the toolbox as comprehensivce yet succinct as we (and the reviewers) could.
+4. Scientific Documentation: Our [paper](https://doi.org/10.1016/j.jneumeth.2016.10.019) on the PhysIO Toolbox explains both the scientific background on physiological noise modeling, as well as the modular structure of the toolbox as comprehensive yet succinct as we (and the reviewers) could.
